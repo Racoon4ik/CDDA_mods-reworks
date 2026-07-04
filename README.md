@@ -1,2 +1,2 @@
 # CDDA_mods-reworks
-Simple nut useful addons for CDDA
+Simple but useful addons for CDDA
